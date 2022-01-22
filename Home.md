@@ -11,6 +11,7 @@ The simulation is based on the following input parameters:
 * Your tax rate (based on the German tax system).
 * Your initial investment at the beginning of your savings plan.
 * The amount of money you want to withdraw monthly after the savings phase has finished.
+
 For more information see section [Background calculations](#background-calculations).
 
 # Background calculations
