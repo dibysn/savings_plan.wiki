@@ -36,7 +36,7 @@ If you move the mouse over the individual bars, the corresponding values ​​f
 If you invest this amount monthly in the investment, you will reach the target amount after the specified time. This is based on the assumption that entered rate of return and rate of inflation are correct.
 
 > Note:\
-This tool does not take into account the dissaving phase. The loss in value due to inflation after the savings phase is therefore not taken into account.
+This tool does not simulate the dissaving phase. The loss in value due to inflation after the savings phase is therefore not taken into account.
 
 # Background calculations
 
