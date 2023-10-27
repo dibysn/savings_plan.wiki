@@ -38,6 +38,9 @@ If you invest this amount monthly in the investment, you will reach the target a
 > Note:\
 This tool does not simulate the dissaving phase. The loss in value due to inflation after the savings phase is therefore not taken into account.
 
+<ins>Area 4</ins>\
+In this area different workspaces can be selected. Currently there is only one workspace, more are still under development.
+
 # Background calculations
 
 Interest on the amounts saved is calculated according to the following scheme.\
