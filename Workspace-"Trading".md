@@ -11,7 +11,7 @@ Trades are divided into active trades and simulation trades. Only active trades 
 
 The user interface is divided into five areas (marked in the screenshot below).
 
-<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_01.png" width="900">
+<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_01.png" width="800">
 
 <ins>Area 1</ins>\
 In this area, the settings for the entire portfolio can be adjusted (initial deposit, 6% rule and 2% rule).
