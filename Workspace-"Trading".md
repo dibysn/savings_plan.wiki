@@ -11,7 +11,7 @@ Trades are divided into active trades and simulation trades. Only active trades 
 
 The user interface is divided into five areas (marked in the screenshot below).
 
-<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_01.png" width="70%">
+<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_01.png" width="900">
 
 <ins>Area 1</ins>\
 In this area, the settings for the entire portfolio can be adjusted (initial deposit, 6% rule and 2% rule).
@@ -19,11 +19,11 @@ In this area, the settings for the entire portfolio can be adjusted (initial dep
 <ins>Area 2</ins>\
 New trades can be created using the following dialog. The drop-down menu is used to select whether it is an active trade or a simulation trade.
 
-<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_02.png" width="25%">
+<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_02.png" width="300">
 
 The columns of the tables (see area 4 and area 5) can be adjusted using the following dialog. Columns to be displayed and their order can be adjusted using drag and drop.
 
-<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_03.png" width="35%">
+<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_trading_screenshot_03.png" width="350">
 
 <ins>Area 3</ins>\
 The current value of the portfolio is displayed in this area. All profits generated are added to the initial portfolio value and all losses are deducted. In addition, the part of the 6% rule that is still available is displayed.
