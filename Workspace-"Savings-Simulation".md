@@ -18,7 +18,7 @@ For more information see section [Background calculations](#background-calculati
 
 The user interface is divided into two areas (marked in the screenshot below).
 
-![savings_plan_areas](https://github.com/dibysn/savings_plan/blob/main/misc/workarea_savings_simulation_screenshot_01.png)
+<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_savings_simulation_screenshot_01.png" width="800">
 
 <ins>Area 1</ins>\
 The input data for the simulation are entered in this area. You can also enter a note if, for example, you manage more than one simulation.
