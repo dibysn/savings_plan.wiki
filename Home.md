@@ -5,4 +5,5 @@ The savings_plan application can be used to simulate and track financial investm
 More information about the individual workspaces can be found in the following wiki pages:
 
 * [Workspace "Savings Simulation"](https://github.com/dibysn/savings_plan/wiki/Workspace-%22Savings-Simulation%22)
+* [Workspace "Dividend Tracker"](https://github.com/dibysn/savings_plan/wiki/Workspace-%22Dividend-Tracker%22)
 * [Workspace "Trading"](https://github.com/dibysn/savings_plan/wiki/Workspace-%22Trading%22)
