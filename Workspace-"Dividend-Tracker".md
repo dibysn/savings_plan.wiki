@@ -34,7 +34,7 @@ The user interface is divided into four main areas (marked in the screenshot bel
 <ins>Area 1</ins>\
 In this area, new shares and new bookings can be created using the following dialogs.
 
-<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_dividend_tracker_screenshot_02.png" width="300">\
+<img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_dividend_tracker_screenshot_02.png" width="300"><br>
 
 <img src="https://github.com/dibysn/savings_plan/blob/main/misc/workarea_dividend_tracker_screenshot_03.png" width="300">
 
