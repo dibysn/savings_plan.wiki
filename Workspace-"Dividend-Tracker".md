@@ -25,7 +25,7 @@ For the YOC of each share, all dividend payments (per unit) from the last 12 mon
 
 For the YOC of the portfolio, the sum of all estimated dividend payments for the next 12 months of the entire portfolio is first calculated. As for the ROTC, the dividends paid in the last 12 months are used as an estimate of future dividend payments. This value is divided by the purchase price of the entire portfolio. The purchase price is determined by the sum of all entry costs of all shares (personal entry price multiplied by the number of shares). The YOC of the portfolio is an indicator of the current personal dividend yield of the entire portfolio, based on the dividend payments from the last year.
 
-# Manaul
+# Manual
 
 The user interface is divided into four main areas (marked in the screenshot below).
 
